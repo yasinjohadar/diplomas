@@ -6,7 +6,7 @@
     <title>دبلوم الفرونت إند الشامل — أكاديمية كلاود سوفت</title>
     <link rel="icon" type="image/png" href="images/logo.png">
     <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
-    <link rel="stylesheet" href="css/diploma.css?v=5.7">
+    <link rel="stylesheet" href="css/diploma.css?v=6.0">
     <style>
       :root { --module-color: var(--brand-blue-light); --hero-glow: rgba(47,127,209,0.3); }
     </style>
@@ -39,47 +39,24 @@
       <p class="diploma-subtitle">مسار واحد متكامل من أول وسم HTML حتى تطبيقات ويب كاملة بـ React و Next.js — مقسّم إلى أربعة مستويات، كل مستوى يُبنى على ما قبله.</p>
     </div>
 
-    <!-- خريطة المستويات -->
-    <div class="level-nav reveal" aria-label="مستويات الدبلوم">
-      <a href="#level-1" class="level-nav-item foundational">
-        <span class="level-nav-step">1</span>
-        <span class="level-nav-body">
-          <strong>المستوى التأسيسي</strong>
-          <small>HTML5 · CSS3</small>
-          <span class="level-nav-meta"><span>الأقسام 01–02</span><span class="topic-badge free">مجاناً بالكامل</span></span>
-        </span>
-      </a>
-      <a href="#level-2" class="level-nav-item advanced">
-        <span class="level-nav-step">2</span>
-        <span class="level-nav-body">
-          <strong>المستوى المتقدم</strong>
-          <small>مشروع أول · Bootstrap · Tailwind · SASS · Git · السيرفرات</small>
-          <span class="level-nav-meta"><span>الأقسام 03–11</span><span class="topic-badge paid">مدفوع</span></span>
-        </span>
-      </a>
-      <a href="#level-3" class="level-nav-item pro">
-        <span class="level-nav-step">3</span>
-        <span class="level-nav-body">
-          <strong>JavaScript الاحترافي</strong>
-          <small>الأساسيات · ES6+ · DOM · Async · مشاريع</small>
-          <span class="level-nav-meta"><span>الأقسام 12–16</span><span class="topic-badge pro">مدفوع</span></span>
-        </span>
-      </a>
-      <a href="#level-4" class="level-nav-item react">
-        <span class="level-nav-step">4</span>
-        <span class="level-nav-body">
-          <strong>React و Next.js و Database</strong>
-          <small>React · Supabase · Next.js · MongoDB · Prisma · Strapi · AI · Deployment · 4 مشاريع Full-Stack</small>
-          <span class="level-nav-meta"><span>الأقسام 17–29</span><span class="topic-badge react">مدفوع</span></span>
-        </span>
-      </a>
+    <!-- رسوم الدبلوم -->
+    <div class="pricing reveal" id="pricing">
+      <div class="pricing-part free">
+        <h2>المستوى الأول (التأسيسي)</h2>
+        <div class="pricing-amount">مجاناً</div>
+        <p>HTML5 و CSS3 بالكامل، بدون أي رسوم.</p>
+      </div>
+      <div class="pricing-part paid">
+        <h2>المستويات الثاني والثالث والرابع معاً</h2>
+        <div class="pricing-amount">150 دولاراً فقط</div>
+        <p><strong>قسط واحد لا غير</strong> يشمل كل الأقسام المدفوعة، وليس 150 دولاراً لكل قسم أو مستوى.</p>
+      </div>
     </div>
 
     <!-- محاور الدبلوم -->
     <div class="modules-section modules-section--tight">
       <div class="section-header reveal">
         <div class="section-title"><span class="icon">📖</span> محاور الدبلوم</div>
-        <p class="section-desc">أربعة مستويات متتالية تأخذك من أساسيات HTML حتى تطبيقات Full-Stack حقيقية منشورة على الإنترنت.</p>
       </div>
 
       <!-- ===== المستوى الأول: التأسيسي ===== -->
@@ -89,17 +66,13 @@
             <h3>المستوى الأول — التأسيسي</h3>
             <span class="topic-badge free">مجاناً بالكامل</span>
           </div>
-          <p>
-            يشمل محوري <strong>HTML5</strong> و <strong>CSS3</strong>.
-            المستوى التأسيسي <strong>مجاناً بالكامل</strong> — بدون أي رسوم انتساب أو رسوم لكل محور.
-          </p>
         </div>
 
       <div class="module-card" style="--module-color: var(--accent-cyan);">
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">01</div>
           <div class="module-title">
-            <h2>أساسيات HTML5 <span class="topic-badge free">المستوى التأسيسي — مجاناً</span></h2>
+            <h2>أساسيات HTML5</h2>
             <p>لغة بناء وهيكلة صفحات الويب بالكامل</p>
           </div>
         </div>
@@ -125,7 +98,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">02</div>
           <div class="module-title">
-            <h2>احتراف CSS3 <span class="topic-badge free">المستوى التأسيسي — مجاناً</span></h2>
+            <h2>احتراف CSS3</h2>
             <p>تجميل وتنسيق المواقع باحترافية وبناء مشروع متكامل</p>
           </div>
         </div>
@@ -159,11 +132,8 @@
           <div class="level-header-top">
             <h3>المستوى الثاني — المتقدم</h3>
             <span class="topic-badge paid">مدفوع</span>
+            <small class="level-note">ضمن القسط الأساسي، بدون رسوم إضافية</small>
           </div>
-          <p>
-            يبدأ بـ<strong>المشروع التطبيقي الأول</strong>، ثم أطر التصميم <strong>Bootstrap</strong> و<strong>Tailwind</strong> و<strong>SASS</strong> مع مشروع احترافي لكل منها، ثم <strong>Git & GitHub</strong> و<strong>السيرفرات والاستضافة</strong> لنشر أعمالك.
-            هذا المستوى <strong>مدفوع بشكل منفصل</strong> عن المستوى التأسيسي المجاني.
-          </p>
         </div>
 
       <!-- Practical Project 1 -->
@@ -171,7 +141,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">03</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> المشروع التطبيقي الأول <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> المشروع التطبيقي الأول</h2>
             <p>17 درساً عملياً — بناء موقع شركة احترافي من الصفر حتى التسليم</p>
           </div>
         </div>
@@ -202,7 +172,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">04</div>
           <div class="module-title">
-            <h2>Bootstrap بالكامل <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2>Bootstrap بالكامل</h2>
             <p>إطار العمل الأشهر لبناء واجهات متجاوبة بسرعة واحترافية</p>
           </div>
         </div>
@@ -234,7 +204,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">05</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع متجر إلكتروني <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع متجر إلكتروني</h2>
             <p>HTML + CSS + Bootstrap — بناء متجر متكامل من الصفر</p>
           </div>
         </div>
@@ -262,7 +232,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">06</div>
           <div class="module-title">
-            <h2>Tailwind CSS بالكامل <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2>Tailwind CSS بالكامل</h2>
             <p>أسلوب Utility-First لبناء واجهات حديثة وسريعة</p>
           </div>
         </div>
@@ -292,7 +262,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">07</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع منصة تعليمية LMS <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع منصة تعليمية LMS</h2>
             <p>بناء مدرسة إلكترونية كاملة بـ Tailwind CSS</p>
           </div>
         </div>
@@ -320,7 +290,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">08</div>
           <div class="module-title">
-            <h2>SASS بالكامل <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2>SASS بالكامل</h2>
             <p>معالج CSS المتقدم لتنظيم وتنسيق المشاريع الكبيرة</p>
           </div>
         </div>
@@ -347,7 +317,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">09</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع موقع عقاري بـ SASS <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع موقع عقاري بـ SASS</h2>
             <p>بناء منصة تسويق عقاري احترافية باستخدام SASS</p>
           </div>
         </div>
@@ -375,7 +345,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">10</div>
           <div class="module-title">
-            <h2>Git & GitHub بالكامل <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2>Git & GitHub بالكامل</h2>
             <p>إدارة المشاريع والتعاون الاحترافي — من أول commit حتى Pull Request</p>
           </div>
         </div>
@@ -408,7 +378,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">11</div>
           <div class="module-title">
-            <h2>السيرفرات والاستضافة بالكامل <span class="topic-badge paid">المستوى المتقدم — مدفوع</span></h2>
+            <h2>السيرفرات والاستضافة بالكامل</h2>
             <p>من شراء النطاق حتى رفع الموقع وتشغيله على السيرفر</p>
           </div>
         </div>
@@ -446,11 +416,8 @@
           <div class="level-header-top">
             <h3>المستوى الثالث — JavaScript الاحترافي</h3>
             <span class="topic-badge paid">مدفوع</span>
+            <small class="level-note">ضمن القسط الأساسي، بدون رسوم إضافية</small>
           </div>
-          <p>
-            احتراف لغة الويب من <strong>الأساسيات</strong> إلى <strong>المفاهيم المتقدمة</strong> و<strong>DOM</strong> و<strong>البرمجة غير المتزامنة</strong>،
-            مع مشاريع تطبيقية تجعل صفحاتك تفاعلية بالكامل — الأساس المتين الذي يقوم عليه React.
-          </p>
         </div>
 
 
@@ -459,7 +426,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">12</div>
           <div class="module-title">
-            <h2>أساسيات JavaScript <span class="topic-badge pro">المستوى الثالث — مدفوع</span></h2>
+            <h2>أساسيات JavaScript</h2>
             <p>من الصفر حتى الدوال السهمية — 20 درساً تأسيسياً</p>
           </div>
         </div>
@@ -494,7 +461,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">13</div>
           <div class="module-title">
-            <h2>JavaScript المتقدمة <span class="topic-badge pro">المستوى الثالث — مدفوع</span></h2>
+            <h2>JavaScript المتقدمة</h2>
             <p>المفاهيم العميقة وميزات ES6+ التي يعتمد عليها React</p>
           </div>
         </div>
@@ -521,7 +488,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">14</div>
           <div class="module-title">
-            <h2>DOM والأحداث وواجهات المتصفح <span class="topic-badge pro">المستوى الثالث — مدفوع</span></h2>
+            <h2>DOM والأحداث وواجهات المتصفح</h2>
             <p>جعل صفحاتك تفاعلية بالكامل</p>
           </div>
         </div>
@@ -547,7 +514,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">15</div>
           <div class="module-title">
-            <h2>البرمجة غير المتزامنة والشبكات والأدوات <span class="topic-badge pro">المستوى الثالث — مدفوع</span></h2>
+            <h2>البرمجة غير المتزامنة والشبكات والأدوات</h2>
             <p>التواصل مع السيرفرات وأدوات المطوّر الحديثة</p>
           </div>
         </div>
@@ -573,7 +540,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">16</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشاريع JavaScript التطبيقية <span class="topic-badge pro">المستوى الثالث — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشاريع JavaScript التطبيقية</h2>
             <p>تطبيق كل ما سبق على مشاريع حقيقية</p>
           </div>
         </div>
@@ -598,12 +565,8 @@
           <div class="level-header-top">
             <h3>المستوى الرابع — React و Next.js و Database (Full-Stack)</h3>
             <span class="topic-badge paid">مدفوع</span>
+            <small class="level-note">ضمن القسط الأساسي، بدون رسوم إضافية</small>
           </div>
-          <p>
-            المستوى الذي يحوّلك إلى مطوّر تطبيقات حقيقية: <strong>React.js</strong> لبناء الواجهات الحديثة مع مشروعين متكاملين (متجر كتب ونظام إدارة منشآت تعليمية)،
-            وربط React بـ<strong>Supabase</strong> كواجهة خلفية جاهزة، ثم <strong>Next.js</strong> لتطبيقات جاهزة للإنتاج مع <strong>MongoDB</strong> و<strong>Prisma ORM</strong> لقواعد البيانات العلائقية، و<strong>Strapi</strong>،
-            مع قسم كامل لـ<strong>الذكاء الاصطناعي</strong> في البرمجة وبناء التطبيقات الذكية، وقسم <strong>النشر</strong> على أشهر المنصات والسيرفرات، وينتهي بـ<strong>4 مشاريع Full-Stack</strong> و<strong>مشروع تخرج</strong> منشور على الإنترنت.
-          </p>
         </div>
 
       <!-- 17 احتراف React.js -->
@@ -611,7 +574,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">17</div>
           <div class="module-title">
-            <h2>احتراف React.js <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>احتراف React.js</h2>
             <p>22 درساً في المفاهيم + مشروعان متكاملان: متجر كتب ونظام إدارة منشآت تعليمية</p>
           </div>
         </div>
@@ -673,7 +636,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">18</div>
           <div class="module-title">
-            <h2>React مع Supabase <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>React مع Supabase</h2>
             <p>Backend جاهز لتطبيقات React: قاعدة بيانات PostgreSQL ومصادقة وتخزين وتحديث لحظي — مع مشروع نظام حجز مواعيد</p>
           </div>
         </div>
@@ -712,7 +675,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">19</div>
           <div class="module-title">
-            <h2>إطار العمل Next.js الشامل <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>إطار العمل Next.js الشامل</h2>
             <p>تطبيقات React جاهزة للإنتاج مع App Router</p>
           </div>
         </div>
@@ -743,7 +706,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">20</div>
           <div class="module-title">
-            <h2>قواعد البيانات MongoDB مع React و Next.js <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>قواعد البيانات MongoDB مع React و Next.js</h2>
             <p>ربط تطبيقاتك بقاعدة بيانات حقيقية مباشرة من Next.js — بدون سيرفر منفصل</p>
           </div>
         </div>
@@ -773,7 +736,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">21</div>
           <div class="module-title">
-            <h2>Prisma ORM مع Next.js <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>Prisma ORM مع Next.js</h2>
             <p>ربط Next.js بقواعد البيانات العلائقية PostgreSQL و MySQL بكود آمن ومنظم — مع مشروع نظام إدارة مهام</p>
           </div>
         </div>
@@ -812,7 +775,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">22</div>
           <div class="module-title">
-            <h2>Strapi — Headless CMS <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>Strapi — Headless CMS</h2>
             <p>واجهات خلفية جاهزة بسرعة لمشاريعك</p>
           </div>
         </div>
@@ -836,7 +799,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">23</div>
           <div class="module-title">
-            <h2><span class="ai-tag">🤖 الذكاء الاصطناعي</span> الذكاء الاصطناعي للمطوّرين <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="ai-tag">🤖 الذكاء الاصطناعي</span> الذكاء الاصطناعي للمطوّرين</h2>
             <p>البرمجة بمساعدة AI بسرعة مضاعفة، وبناء تطبيقات ذكية: دردشة، بحث دلالي، RAG ووكلاء</p>
           </div>
         </div>
@@ -876,7 +839,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">24</div>
           <div class="module-title">
-            <h2>النشر Deployment <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2>النشر Deployment</h2>
             <p>أشهر طرق رفع تطبيقات React و Next.js: المنصات السحابية والسيرفرات الخاصة والنشر التلقائي</p>
           </div>
         </div>
@@ -901,12 +864,6 @@
         <div class="projects-showcase-eyebrow">🏆 قسم المشاريع المتكاملة</div>
         <h3>4 أنظمة Full-Stack حقيقية بمستوى الشركات العالمية</h3>
         <p>تبني كل نظام من الصفر حتى الإطلاق: تحليل، قاعدة بيانات، واجهات، لوحة تحكم، صلاحيات، دفع، تقارير وميزات ذكاء اصطناعي — لتخرج بملف أعمال يضاهي مطوّري الشركات الكبرى.</p>
-        <div class="showcase-grid">
-          <div class="showcase-tile"><span class="showcase-tile-icon">🛒</span><span>متجر إلكتروني متكامل</span></div>
-          <div class="showcase-tile"><span class="showcase-tile-icon">🎓</span><span>مدرسة إلكترونية (LMS)</span></div>
-          <div class="showcase-tile"><span class="showcase-tile-icon">📊</span><span>برنامج محاسبة</span></div>
-          <div class="showcase-tile"><span class="showcase-tile-icon">👥</span><span>نظام إدارة الموارد البشرية (HRMS)</span></div>
-        </div>
         <div class="showcase-stack">Next.js · React · MongoDB · Prisma · Auth.js · Tailwind · Stripe · AI SDK · Vercel</div>
       </div>
 
@@ -916,7 +873,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">25</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 🛒 متجر إلكتروني متكامل <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 🛒 متجر إلكتروني متكامل</h2>
             <p>منصة تجارة إلكترونية حقيقية بالدفع الإلكتروني ولوحة تحكم كاملة</p>
           </div>
         </div>
@@ -946,7 +903,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">26</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 🎓 مدرسة إلكترونية (LMS) <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 🎓 مدرسة إلكترونية (LMS)</h2>
             <p>منصة تعليمية كاملة: دورات، فيديو، اختبارات، شهادات واشتراكات</p>
           </div>
         </div>
@@ -975,7 +932,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">27</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 📊 برنامج محاسبة <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 📊 برنامج محاسبة</h2>
             <p>نظام محاسبي احترافي بالقيد المزدوج والفواتير والتقارير المالية</p>
           </div>
         </div>
@@ -1005,7 +962,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">28</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 👥 نظام إدارة الموارد البشرية (HRMS) <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع Full-Stack</span> 👥 نظام إدارة الموارد البشرية (HRMS)</h2>
             <p>إدارة الموظفين من التوظيف حتى الرواتب وتقييم الأداء</p>
           </div>
         </div>
@@ -1034,7 +991,7 @@
         <div class="module-header" onclick="toggleModule(this)">
           <div class="module-number">29</div>
           <div class="module-title">
-            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع التخرج Full-Stack <span class="topic-badge react">المستوى الرابع — مدفوع</span></h2>
+            <h2><span class="project-tag">🛠️ مشروع عملي</span> مشروع التخرج Full-Stack</h2>
             <p>تطبيق متكامل يجمع كل ما تعلمته في الدبلوم</p>
           </div>
         </div>
