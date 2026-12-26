@@ -326,12 +326,6 @@ nav.scrolled { background: var(--overlay-88); backdrop-filter: blur(20px); -webk
   background: var(--accent-purple);
   border-color: transparent; color: #fff;
 }
-.ai-tag {
-  display: inline-flex; align-items: center; gap: 4px; vertical-align: middle;
-  padding: 2px 10px; margin-left: 6px; border-radius: 100px;
-  font-size: 0.7rem; font-weight: 800; line-height: 1.5; color: #fff;
-  background: var(--accent-purple);
-}
 
 /* flat style: no decorative hero glow */
 .diploma-hero::before { display: none; }
